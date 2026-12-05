@@ -1,0 +1,11 @@
+[project]
+name = "grok-discord-bot"
+version = "0.1.0"
+description = "Discord bot for Grok with per-channel memory, personas, rate limiting and message splitting"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
